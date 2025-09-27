@@ -3,7 +3,8 @@
         {
             "name": "Linux",
             "includePath": [
-                "${workspaceFolder}/**"
+                "${workspaceFolder}/**",
+                "/workspaces/faculdade_estacio/include/**"
             ],
             "defines": [],
             "compilerPath": "/usr/bin/clang",
